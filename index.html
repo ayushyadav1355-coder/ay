@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Sign-up Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Student Sign-up Form</h1>
+    <form id="signupForm" class="form-card" action="#" method="post" novalidate>
+      <div class="row">
+        <label for="fullName">Full name</label>
+
+        <input
+          type="text"
+          id="fullName"
+          name="fullName"
+          placeholder="e.g. Ayush Yadav"
+          required
+          minlength="3"
+        />
+
+      </div>
+
+
+      <div class="row">
+        <label for="email">Email address</label>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@mail.com"
+          required
+        />
+
+      </div>
+
+      
+      <div class="row">
+        <label for="age">Age</label>
+
+        <input
+          type="number"
+          id="age"
+          name="age"
+          min="6"
+          max="100"
+          placeholder="Your age"
+          required
+        />
+
+      </div>
+
+
+      <div class="row">
+        <label for="password">Create password</label>
+
+        <input
+          type="password"
+          id="password"
+          name="password"
+          minlength="6"
+          placeholder="At least 6 characters"
+          required
+        />
+
+      </div>
+
+      
+      <fieldset class="row">
+        
+        <legend>Gender</legend>
+
+        <label class="inline">
+          <input type="radio" name="gender" value="female" required /> Female
+        </label>
+
+        <label class="inline">
+          <input type="radio" name="gender" value="male" /> Male
+        </label>
+
+        <label class="inline">
+          <input type="radio" name="gender" value="other" /> Other
+        </label>
+      </fieldset>
+
+
+      <fieldset class="row">
+        <legend>Interests (choose all that apply)</legend>
+
+        <label class="inline">
+          <input type="checkbox" name="interests" value="coding" /> Coding
+        </label>
+
+        <label class="inline">
+          <input type="checkbox" name="interests" value="drawing" /> Drawing
+        </label>
+
+        <label class="inline">
+          <input type="checkbox" name="interests" value="sports" /> Sports
+        </label>
+      </fieldset>
+
+      <div class="row">
+        <label for="grade">Class / Grade</label>
+
+        <select id="grade" name="grade" required>
+          
+          <option value="">Select grade</option>
+        
+
+          <option>Grade 1</option>
+          <option>Grade 2</option>
+          <option>Grade 3</option>
+          <option>Grade 4</option>
+          <option>Grade 5</option>
+        </select>
+      </div>
+
+
+      <div class="row">
+        <label for="about">Tell us (one line) about yourself</label>
+
+        <textarea
+          id="about"
+          name="about"
+          rows="3"
+          maxlength="200"
+          placeholder="I love science..."
+        ></textarea>
+
+      </div>
+
+
+      <p class="helper">Fields marked with * are required.</p>
+
+
+      <div class="actions">
+        <button type="submit" class="btn primary">Submit</button>
+
+        <button type="reset" class="btn">Reset</button>
+        
+      </div>
+
+    </form>
+    <footer class="footer">
+      Open this file in a browser to fill your details.</details>.
+    </footer>
+
+  </main>
+</body>
+</html>
